@@ -46,4 +46,9 @@ The `selector` attribute is required on the `<script>` tag. The value should be 
 
 - [Example inline syntax](https://github.com/pynklynn/ezwc/wiki/Inline-Syntax)
 - [Example imported syntax](https://github.com/pynklynn/ezwc/wiki/Imported-Syntax)
-- Syntactic sugar provided by the CLI
+- [Notes about the script block](https://github.com/pynklynn/ezwc/wiki/The-Script-Block)
+
+## Other
+
+- [Style preprocessors, Typescript, and template engines](https://github.com/pynklynn/ezwc/wiki/Style-preprocessors,-Typescript,-and-template-engines)
+- [Config file](https://github.com/pynklynn/ezwc/wiki/Config-file)
