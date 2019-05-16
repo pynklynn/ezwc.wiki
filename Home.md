@@ -14,9 +14,9 @@ Essentially, a .ezwc file goes in and a usable ES2015+ .js file containing your 
 
 EZWC CLI comes with different commands:
 
-- Default usage
-- `generate`/`g`
-- `new`/`n`
+- [Default usage](https://github.com/pynklynn/ezwc/wiki/Default-Usage)
+- [`generate`/`g`](https://github.com/pynklynn/ezwc/wiki/Generate-Command)
+- `new`/`n` - coming soon
 
 ## Syntax
 
