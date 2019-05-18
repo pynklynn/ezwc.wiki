@@ -16,7 +16,7 @@ EZWC CLI comes with different commands:
 
 - [Default usage](https://github.com/pynklynn/ezwc/wiki/Default-Usage)
 - [`generate`/`g`](https://github.com/pynklynn/ezwc/wiki/Generate-Command)
-- `new`/`n` - coming soon
+- [`new`/`n`](https://github.com/pynklynn/ezwc/wiki/New-command)
 
 ## Syntax
 
