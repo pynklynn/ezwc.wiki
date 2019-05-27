@@ -43,13 +43,12 @@ EZWC supports some template engines. In order to use the template engine (both f
 </template>
 
 <!-- imported -->
-<template lang="pug" src="my-component.ezwc.pug"></template>
+<template lang="ejs" src="my-component.ezwc.ejs"></template>
 ```
 
 Currently supported template engines:
 
 * Lit HTML - `lang="lit"` or `lang="lit-html"`
-* Pug - `lang="pug"`
 * Handlebars - `lang="hbs"` or `lang="handlebars"`
 * EJS - `lang="ejs"`
 
