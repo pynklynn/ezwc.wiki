@@ -10,6 +10,7 @@ When set to use the router, the command will do the following after all question
 * Generate a base stylesheet for the application
 * Generate a main file for managing imports
 * Generate an index.html file
+* Generate a webpack.config.js file
 * Initialize the NPM project and install modules
 * Build the project so that it is runnable immediately
 
